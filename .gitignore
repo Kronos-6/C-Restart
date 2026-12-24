@@ -1,0 +1,39 @@
+# Результаты сборки и восстановления пакетов
+[Bb]in/
+[Oo]bj/
+artifacts/
+publish/
+
+# Файлы, создаваемые Visual Studio и Rider
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+# Результаты тестов и отчёты о покрытии
+[Tt]est[Rr]esults/
+coverage/
+*.coverage
+*.coveragexml
+coverage.cobertura.xml
+
+# Локальные NuGet-пакеты и резервные копии
+packages/
+*.nupkg
+*.snupkg
+
+# Локальные секреты и временные файлы
+.env
+.env.local
+.env.*.local
+!.env.example
+*.tmp
+*.swp
+*~
+
+# Файлы операционной системы
+.DS_Store
+Thumbs.db
