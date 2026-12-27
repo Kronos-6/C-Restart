@@ -1,33 +1,34 @@
 ﻿using System;
-
+using System.Collections.Generic;
 namespace MyApp;
 
 class Program
 {
-    enum Operation
-    {
-        Add,
-        Subtract,
-        Multiply,
-        Divide
-    }
+
     static void Main(string[] args)
     {
-        int a = 10;
-        int b = 3;
-        int conclusion = 0;
-        Operation op = Operation.Multiply;
-        switch (op)
+        List<string> tasks = new List<string>()
         {
-            case Operation.Add: conclusion = a + b; break;
-            case Operation.Subtract: conclusion = a - b; break;
-            case Operation.Multiply: conclusion = a * b; break;
-            case Operation.Divide: conclusion = a / b; break;
-            default: Console.WriteLine("Неизвестная операция"); break; //не просил отключать вывод ниже если окажется неизвестное действие
+            "Открыть проект",
+            "Сделать зарядку",
+            "Прочитать главу"
+        };
+        tasks.Add("Повторить List<T>");
+        tasks.Insert(1, "Проверить сборку");
+        tasks.Remove("Сделать зарядку");
+        Console.WriteLine(tasks.Count);
+        for(int i  = 0; i < tasks.Count; i++)
+        {
+            Console.WriteLine($"{i+1}. {tasks[i]}");
         }
-        Console.WriteLine($"Значение вычесления: {conclusion}");
-        Console.WriteLine(Operation.Multiply);
-        Console.WriteLine((int)op);
+        if(tasks.Contains("Повторить List<T>"))
+        {
+            Console.WriteLine("Элемент Повторить List<T>, в списке есть");
+        }
+        else
+        {
+            Console.WriteLine("Элемента Повторить List<T> в списке нет");
+        }
     }
 }
 
